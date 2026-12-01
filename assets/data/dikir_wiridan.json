@@ -1,0 +1,157 @@
+{
+  "judul": "Amalan Sehari-hari Ikhwan TQN Pondok Pesantren Suryalaya",
+  "keterangan": "Amalan dzikir wiridan yang diwajibkan bagi ikhwan TQN Suryalaya setiap selesai melaksanakan shalat fardhu.",
+  "audio": "assets/data/dikir_wiridan.mp3",
+  "dalil_pembuka": {
+    "arab": "فَإِذَا قَضَيْتُمُ الصَّلَاةَ فَاذْكُرُوا اللَّهَ",
+    "latin": "Fa-idzaa qodhoitumush sholaata fadzkurulloh",
+    "terjemahan": "Bilamana engkau telah selesai mengerjakan shalat, maka berdzikirlah."
+  },
+  "bagian": [
+    {
+      "no": 1,
+      "judul": "Tawassul Pembuka (Ilaa Hadhorotin Nabi)",
+      "item": [
+        {
+          "nama": "Basmalah dan Tawassul kepada Nabi",
+          "arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، إِلَى حَضْرَةِ النَّبِيِّ الْمُصْطَفَى مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى آلِهِ وَأَصْحَابِهِ وَأَزْوَاجِهِ وَذُرِّيَّاتِهِ وَأَهْلِ بَيْتِـهٖ أَجْمَعِينَ، شَيْءٌ لِلَّهِ لَهُمْ، الْفَاتِحَةُ",
+          "latin": "Bismillaahirrahmaanirrahiim, Ilaa hadhorotin nabiyyil musthofaa Muhammadin shollalloohu 'alaihi wasallam. Wa'alaa aalihii wa ash-haabihii wa azwaajihii wa dzurriyyaatihii wa ahli baitihii ajma'iin. Syaiun lillaahi lahum. Al-Faatihah.",
+          "terjemahan": "Ya Allah, semoga sampai (rahmat Allah) ke hadapan Nabi Besar Muhammad SAW. Semoga Allah menambah rahmat kepada Nabi serta keselamatan kepada keluarga, sahabat, istri, anak cucu dan ahli baitnya. Segala perkara kepunyaan Allah dan tetaplah kepada-Nya. Al-Fatihah.",
+          "pengulangan": "1x",
+          "catatan": "Dilanjutkan membaca surat Al-Fatihah"
+        },
+        {
+          "nama": "Istighfar",
+          "arab": "اَسْتَغْفِرُ اللَّهَ الْغَفُوْرَ الرَّحِيْمَ",
+          "latin": "Astaghfirulloohal ghofuuror rohiim",
+          "terjemahan": "Aku memohon ampunan kepada Allah Yang Maha Pengampun dan Maha Penyayang.",
+          "pengulangan": "3x"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "judul": "Shalawat dan Dzikir",
+      "item": [
+        {
+          "nama": "Shalawat",
+          "arab": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ",
+          "latin": "Allaahumma sholli 'alaa sayyidinaa Muhammadin wa 'alaa aalihii wa shohbihii wa sallim",
+          "terjemahan": "Yaa Allah, limpahkanlah rahmat-Mu kepada Junjunan kami Muhammad SAW. dan kepada keluarganya, dan para sahabatnya, serta limpahkanlah keselamatan baginya.",
+          "pengulangan": "3x"
+        },
+        {
+          "nama": "Doa Ilaahi Anta Maqshuudi",
+          "arab": "إِلَهِي أَنْتَ مَقْصُودِي وَرِضَاكَ مَطْلُوبِي أَعْطِنِي مَحَبَّتَكَ وَمَعْرِفَتَكَ",
+          "latin": "Ilaahii anta maqshuudi waridhooka mathluubii a'thinii mahabbataka wa ma'rifataka",
+          "terjemahan": "Tuhanku, Engkaulah yang aku maksud dan keridhoan-Mu yang aku cari. Berikanlah kepadaku kecintaan dan ma'rifat kepada-Mu.",
+          "pengulangan": "1x"
+        },
+        {
+          "nama": "Kalimat Tauhid (Dzikir Jahr)",
+          "arab": "لَا إِلَهَ إِلَّا اللَّهُ",
+          "latin": "Laa ilaaha illallaah",
+          "terjemahan": "Tiada Tuhan selain Allah.",
+          "pengulangan": "3x, kemudian dilanjutkan sekurang-kurangnya 165x",
+          "catatan": "Semakin banyak semakin baik. Sebaiknya diakhiri pada hitungan bilangan ganjil."
+        },
+        {
+          "nama": "Penutup Dzikir",
+          "arab": "سَيِّدُنَا مُحَمَّدٌ رَسُوْلُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+          "latin": "Sayyidunaa Muhammadur rosuululloohi shollalloohu 'alaihi wa sallam",
+          "terjemahan": "Junjunan kita Muhammad Rasulullah SAW. semoga rahmat dan keselamatan Allah senantiasa dilimpahkan kepadanya.",
+          "pengulangan": "1x",
+          "catatan": "Dibaca sebagai penutup rangkaian dzikir Laa ilaaha illallah"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "judul": "Do'a",
+      "item": [
+        {
+          "nama": "Doa Shalawat Panjang (Doa Setelah Dzikir)",
+          "arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، اَللّٰهُـمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُنْجِيْنَا بِـهَا مِنْ جَمِيْعِ الْأَهْوَالِ وَالْاٰفَاتِ وَتَـقْضٖى لَنَا بِـهَا جَمِيْعَ الْحَاجَاتِ وَتُطَهِّرُنَا بِـهَا مِنْ جَمِيْعِ السَّـيِّاٰتِ وَتَرْفَعُنَا بِـهَا عِنْدَكَ أَعْلَى الدَّرَجَاتِ وَتُبَلِّغُنَا بِـهَا أَقْصَى الْغَـايَاتِ مِنْ جَمِيْعِ الْخَيْرَاتِ فِى الْحَيَاةِ وَبَعْدَ الْمَمَاتِ إِنَّ الَّذِيْنَ يُبَايِعُوْنَكَ إِنَّمَا يُبَايِعُوْنَ اللّٰهَ يَدُ اللّٰهِ فَوْقَ أَيْدِيْهِمْ فَمَنْ نَكَثَ فَإِنَّمَا يَنْكُثُ عَلٰى نَفْسِهٖ ۖوَمَنْ أَوْفٰى بِمَا عَـاهَدَ عَلَيْهُ اللّٰهَ فَسَيُؤْتِيْهِ أَجْرًاعَظِيْمًا",
+          "latin": "Bismillāhir Rahmānir Rahīm. Allāhumma shalli ‘alā sayyidinā Muhammadin wa ‘alā āli sayyidinā Muhammad shalātan tunjīnā bihā min jamī’il ahwali wal āfāt wataqdhī lanā bihā jamī’al hājāt wa tuthahhiru nā bihā min jamī’is sayyi-āt wa tar fa’unā bihā ‘indaka a’lad darajāt wa tuballighunā bihā aqshal ghā yā ti min jamī’il khayrāti filhayāti wa ba’dal mamāt innalladzīna yubā yi ‘ū naka innamā yubā yi ‘ū nallāh yadullāhi fawqa aydīhim faman nakatsa fainnamā yangkutsu ‘alā nafsih waman aw fā bimā ‘ā hada ‘alayhullāha fasayu’ tīhi ajran ‘azhīmā.",
+          "terjemahan": "Dengan menyebut nama Allah yang Maha Pengasih lagi Maha Penyayang. Ya Allah limpahkan rahmat-Mu kepada Nabi Muhammad SAW. dan keluarganya. Dengan rahmat-Mu yang akan menyelamatkan kami dari segala marabahaya, mengabulkan semua keperluan kami, membersihkan kami dari segala kesalahan, mengangkat kami ke tempat derajat yang tinggi serta menyampaikan kami pada puncak kebahagiaan, sejak kami hidup sampai meninggal dunia. Sesungguhnya orang-orang yang berjanji setia kepadamu, itu sebenarnya mereka berjanji kepada Allah, tangan Allah diatas tangan-tangan (kekuasaan) mereka. Maka barangsiapa melanggar janjinya niscaya akibat dari melanggar janji itu akan menimpa dirinya sendiri dan barangsiapa yang menepati janjinya kepada Allah maka Allah akan memberinya pahala yang besar.",
+          "pengulangan": "1x",
+          "catatan": "Doa ini dapat ditambah dengan doa-doa lainnya yang dikehendaki."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "judul": "Tawassul Pahala kepada Nabi (Ilaa Hadhorotin Nabi)",
+      "item": [
+        {
+          "nama": "Tawassul Pahala Dzikir kepada Nabi",
+          "arab": "إِلَى حَضْرَةِ النَّبِيِّ الْمُصْطَفَى مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى آلِهِ وَأَصْحَابِهِ وَأَزْوَاجِهِ وَذُرِّيَّاتِهِ وَأَهْلِ بَيْتِـهٖ أَجْمَعِينَ، شَيْءٌ لِلَّهِ لَهُمْ، الْفَاتِحَةُ",
+          "latin": "Ilā hadlratin nabiyyil mushthafā Muhammadin shallallāhu alayhi wa sallam wa ‘alā ālihī wa ash-hā bihī wa azwā jihī wa dzurriyyātihī wa ahli baytihī ajma’īn, syai-ul lillāhi lahumul fātihah.",
+          "terjemahan": "Yaa Allah, semoga disampaikan pahala ini ke hadapan Nabi Besar Muhammad SAW. Semoga Allah menambah rahmat kepada Nabi serta keselamatan kepada keluarga, sahabat, istri, anak cucu dan ahli baitnya. Segala perkara kepunyaan Allah dan tetaplah kepada-Nya. Al-Faatihah.",
+          "pengulangan": "1x",
+          "catatan": "Dilanjutkan membaca surat Al-Fatihah, sebagai penyampaian pahala dzikir yang telah dibaca"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "judul": "Tawassul Silsilah Tarekat",
+      "item": [
+        {
+          "nama": "Tawassul kepada Arwah Silsilah Qodiriyyah wa Naqsyabandiyyah",
+          "arab": "ثُـمَّ إِلٰى أَرْوَاحِ أَهْلِ السِّلْسِلَةِ الْقَادِرِيَّةِ وَالنَّقْشَبَنْدِيَّةِ وَجَمِيْعِ أَهْلِ الطُّرُقِ خُصُوْصًا إِلٰى حَضْرَةِ سُلْطَانِ اْلأَوْلِيَاءِ غَوْثِ اْلأَعْظَمِ قُطْبِ الْعَالَمِيْنَ السَّـيِّدِ الشَّيْخِ عَبْدِالْقَادِرِالْجَيْلَانِيِّ قَدَّسَ اللّٰهُ سِرَّهُ وَالسَّـيِّدِ الشَّيْخِ اَبِى الْقَاسِمِ جُنَيْدِ الْبَغْدَادِيِّ وَالسَّـيِّدِ الشَّيْخِ أَحْمَدْ خَاطِبْ الشَّمْبَاسِيِّ بْنِ عَبْدِ الْغَفَّارِ وَالسَّـيِّدِ الشَّيْخِ طَلْحَةَ كَالِسَافُوْا شِرْبُوْنِ وَالسَّـيِّدِ الشَّيْخِ عَبْدِ الْكَرِيْمِ بَنْتَنْ وَحَضْرَةِ شَيْخِنَا الْمُكَرَّمِ السَّـيِّدِ الشَّيْخِ عَبْدِ اللّٰهِ مُبَارَكِ بْنِ نُوْرِ مُحَمَّدٍ وَحَضْرَةِ شَيْخِنَا الْمُكَرَّمِ السَّـيِّدِ الشَّيْخِ أَحْمَد صَاحِبُ الْوَفٰى تَاجُ الْعَارِفِيْنَ وَأُصُوْلِهِمْ وَفُرُوْعِهِمْ وَأَهْلِ سِلْسِلَتِهِمْ وَالْأٰخِذِيْنَ عَنْهُمْ شَيْءٌ لِلّٰهِ لَهُمُ الْفَاتِحَةُ",
+          "latin": "Tsumma ilā arwāhi ahlissilsilatil qādiriyyah wan naqsybandiyyah wajamī’i ahlith thuruqi khusūshan ilā hadlrati sulthānil awliyā ghawtsil a’zhami quthbil ‘ālamīn assayyidisy Syaykh ‘Abdul Qādir al-Jaylānī qaddasallāhu sirrahu, was sayyidisy Syaykh Abil Qāsim Junaydil Baghdādī, was sayyidisy Syaykh Ahmad Khatib Syambās ibni ‘Abdil Ghaffar, was sayyidisy Syaykh Thalhah Kali Sapu Cirebon, was sayyidisy Syaykh Abdullah Mubârak bin Nūr Muhammad, wa hadlrati syaykhinal mukarram Ahmad Shahibulwafa Tājul Arifin qs. Wa ushūlihim wa furū’ihim wa ahli silsilatihim wal ākhidzīna ‘anhum, syay ul lillāhi lahumul fātihah.",
+          "terjemahan": "Semoga engkau sampaikan (rahmat) kepada para arwah silsilah tarekat Qoodiriyyah wa Naqsyabandiyyah dan kepada semua ahli tarekat terutama kepada pimpinan para wali, penolong agama Allah yang Maha Agung, Syaikh 'Abdul Qodir al-Jailani dan kepada Syaikh Abul Qosim Junaidil al-Baghdadi serta Syaikh Ahmad Khotib as-Syambasyi 'Abdul Ghoffar dan Syaikh Tholhah Kalisapu Cirebon dan Syaikh Abdul Karim Banten dan yang terhormat Guru kita yang dimuliakan Syaikh Abdullah Mubarok Bin Nur Muhammad ra. dan Syaikh Ahmad Shohibulwafa Tajul Arifin ra., semoga Allah melimpahkan keridhaan kepada mereka dan kepada leluhurnya dan cabang-cabangnya dan ahli keluarga silsilahnya dan semua yang mengambil berkah dari semuanya. Segala perkara kepunyaan Allah dan tetaplah kepada-Nya. Al-Faatihah.",
+          "pengulangan": "1x",
+          "catatan": "Dilanjutkan membaca surat Al-Fatihah"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "judul": "Tawassul kepada Orang Tua dan Kaum Muslimin",
+      "item": [
+        {
+          "nama": "Tawassul kepada Arwah Bapak Ibu dan Kaum Muslimin",
+          "arab": "ثُمَّ إِلَى أَرْوَاحِ آبَائِنَا وَأُمَّهَاتِنَا، وَلِكَافَّةِ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ، وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، أَحْيَائِهِمْ مِنْهُمْ وَالْأَمْوَاتِ، شَيْءٌ لِلَّهِ لَهُمْ، الْفَاتِحَةُ",
+          "latin": "Tsumma ilā arwāhi ābā inā wa ummahā tinā walikāf fatil muslimīna walmuslimāti wal muminīna wal muminātil ahyā i minhum wal amwāt, syay ‘ullillāhi lahumul fātihah.",
+          "terjemahan": "Selanjutnya semoga Allah menyampaikan (rahmat) kepada bapak-bapak kami, ibu-ibu kami dan kepada semua muslimin dan muslimat, mukminin dan mukminat, baik yang masih hidup maupun yang telah meninggal dunia. Segala perkara kepunyaan Allah dan tetaplah kepada-Nya. Al-Faatihah.",
+          "pengulangan": "1x",
+          "catatan": "Dilanjutkan membaca surat Al-Fatihah"
+        },
+        {
+          "nama": "Istighfar",
+          "arab": "اَسْتَغْفِرُ اللَّهَ رَبِّي مِنْ كُلِّ ذَنْبٍ وَأَتُوْبُ إِلَيْهِ",
+          "latin": "Astaghfirullooha robbii min kulli dzanbin wa atuubu ilaih",
+          "terjemahan": "Aku memohon ampunan kepada Allah Tuhanku dari segala dosa dan aku bertaubat kepada-Nya.",
+          "pengulangan": "3x"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "judul": "Shalawat Ibrahimiyah dan Tawajjuh",
+      "item": [
+        {
+          "nama": "Shalawat Ibrahimiyah",
+          "arab": "اَللّٰهُـمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى سَيِّدِنَا إِبْرَاهِيْمَ وَعَلٰى اٰلِ سَيِّدِنَا إِبْرَاهِيمَ وَبَارِكْ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى سَيِّدِنَا إِبْرَاهِيْمَ وَعَلٰى اٰلِ سَيِّدِنَا إِبْرَاهِيمَ فِى الْعَالَمِيْنَ إِنَّكَ حَمِيدٌ مَّجِيْدٌ",
+          "latin": "Allāhumma shalli ‘alā sayyidinā Muhammadiw wa ‘alā āli sayyidinā Muhammad kamā shallayta ‘alā sayyidinā Ibrāhīm wa ‘alā āli sayyidinā Ibrāhīm wa bārik ‘alā sayyidinā Muhammadiw wa ‘alā āli sayyidinā Muhammad kamā bārakta ‘alā sayyidinā Ibrāhīm wa ‘alā āli sayyidinā Ibrāhīm fil ‘ālamīna innaka hamīdum majīd.",
+          "terjemahan": "Yaa Allah semoga Engkau melimpahkan rahmat kepada Nabi Muhammad SAW dan keluarganya seperti halnya Engkau melimpahkan rahmat kepada Nabi Ibrahim dan keluarganya dan semoga Engkau melimpahkan barokah kepada Nabi Muhammad SAW dan keluarganya seperti halnya Engkau melimpahkan barokah kepada Nabi Ibrahim dan keluarganya. Di seluruh alam Engkau Maha Terpuji lagi Maha Agung.",
+          "pengulangan": "1x"
+        },
+        {
+          "nama": "Doa Ilaahi Anta Maqshuudi",
+          "arab": "إِلَهِي أَنْتَ مَقْصُودِي وَرِضَاكَ مَطْلُوبِي أَعْطِنِي مَحَبَّتَكَ وَمَعْرِفَتَكَ",
+          "latin": "Ilāhī anta maqshūdī wa ridlāka mathlūbī a'thinī mahabbataka wa ma' rifataka",
+          "terjemahan": "Tuhanku, Engkaulah yang aku maksud dan keridhoan-Mu yang aku cari. Berikanlah kepadaku kecintaan dan ma'rifat kepada-Mu.",
+          "pengulangan": "1x"
+        }
+      ]
+    }
+  ],
+  "tawajjuh": {
+    "judul": "Tawajjuh (Dzikir Khofi)",
+    "deskripsi": "Kepala ditundukkan ke sebelah kiri dengan kedua mata terpejam serta bibir dirapatkan, lidah dilipatkan ke langit-langit, gigi dirapatkan tidak bergerak, sedangkan hati terus berdzikir khofi sekuatnya.",
+    "catatan": "Dilakukan setelah rangkaian shalawat dan doa di atas selesai, sebagai penutup amalan sehari-hari."
+  }
+}
